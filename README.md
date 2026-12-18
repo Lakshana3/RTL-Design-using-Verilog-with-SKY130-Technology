@@ -123,11 +123,11 @@ Create VLSI folder and clone the following github repos:
 kunalg123/vsdflow
 kunalg123/sky130RTLDesignAndSynthesisWorkshop
 
-The `/home/lakshanaramalingam1997/VLSI/vsdflow` directory will install all the necessary tools for the lab.
+The `~/VLSI/vsdflow` directory will install all the necessary tools for the lab.
 
 ![d1sk2l1_1](/images/d1sk2l1_1.png)
 
-Inside this directory `/home/lakshanaramalingam1997/VLSI/sky130RTLDesignAndSynthesisWorkshop`,
+Inside this directory `~/VLSI/sky130RTLDesignAndSynthesisWorkshop`,
 - my_lib contains all the library files
 - my_lib/lib contains sky130 standard cell library which is used for synthesis
 - my_lib/verilog_models contains standard cell verilog models of standard cells present in .lib file
@@ -216,7 +216,7 @@ Synthesis
 	  
 ![d1sk3l2_2](/images/d1sk3l2_2.png)
 
-**Addpic**
+*Workshop screenshot pending.*
 
 #### 3c. Introduction to logic synthesis part2
 
@@ -242,7 +242,7 @@ A Synthesizer will first do a syntactical check and then start to map the design
 
 ![d1sk3l3_1](/images/d1sk3l3_1.png)
 
-**Addpic**
+*Workshop screenshot pending.*
 
 ### 4. Labs using Yosys and Sky130 PDKs
 
