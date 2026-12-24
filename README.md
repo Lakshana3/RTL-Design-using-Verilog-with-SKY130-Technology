@@ -1,6 +1,6 @@
 # RTL-Design-using-Verilog-with-SKY130-Technology
 
-> **Scope:** Workshop notes and lab screenshots; standalone RTL/testbenches and synthesis scripts are not included, so this is documentation of learning, not an independently runnable project.
+VSD workshop (2022). I worked through Verilog simulation using Icarus Verilog and GTKWave, Yosys synthesis, timing libraries, flop coding styles, gate-level simulation and logic optimization. The notes and screenshots below document the workshop exercises.
 
 ## **Index**
 
